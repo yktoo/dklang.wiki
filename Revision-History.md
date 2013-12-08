@@ -24,6 +24,9 @@
     * DKL_LanguageCodes
   * Help updated.
   
+## 2013.12.07: DKLang 4.0.1
+  * Added support for FireDAC
+
 ## 2008.12.13: DKLang 4.0RC1
 
   * Package rewritten for BDS 2009 compatibility, thanks to Bruce J. Miller.
