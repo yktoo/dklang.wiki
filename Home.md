@@ -1,4 +1,4 @@
-[Wiki Page Index](_pages)
+[Wiki Page Index](wiki/_pages)
 
 DKLang Localization Package is a set of classes intended to simplify localization of applications written in Delphi.
 
