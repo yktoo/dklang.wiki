@@ -1,0 +1,3 @@
+  * The implemented localization mechanism doesn't support VFI (visual form inheritance). Put the language controller onto a final, derived form, and not onto the common ancestor form, since there's no means to track the origin of a property value.
+  * There is no support for custom-defined properties implemented (ie. ones defined with DefineProperties() method). Implementing such a feature would require knowing and analyzing all the form's (visual) ancestors, which is a somewhat hard task.
+  * DKLang package requires that you have an active project open when editing forms. If you edit a form on its own, the language source file will NOT be updated. 
