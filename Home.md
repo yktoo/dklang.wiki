@@ -1,3 +1,5 @@
+[Wiki Page Index](_pages)
+
 DKLang Localization Package is a set of classes intended to simplify localization of applications written in Delphi.
 
 This project expands DKLang Localization Package (http://yktoo.com/software/dklang) to work on all current (XE5) platforms: VCL (win32 & win64) & FireMonkey (win32, win64, OSX, Android, & iOS).
