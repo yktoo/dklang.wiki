@@ -40,7 +40,7 @@ What are the benefits of DKLang compared to Delphi's ITE (Integrated Translation
   * Version 4: Delphi 2009 or higher to support Unicode VCL. See the "DKLang_v4" branch for this release.
 
 ## Caveats
-While this release (v5) retains much of the original code, there have been [RevisionHistory numerous changes] and this release should be considered beta. While all of the code and examples have been compiled for all of the targeted platforms, the mobile targets have only been tested on simulators, not actual hardware.
+While this release (v5) retains much of the original code, there have been [numerous changes](Revision History) and this release should be considered beta. While all of the code and examples have been compiled for all of the targeted platforms, the Android targets have not been tested on actual hardware.
 
 ## License
 The contents of this package are subject to the Mozilla Public License Version 1.1 (the License); you may not use this package except in compliance with the License.
