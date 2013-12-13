@@ -39,7 +39,7 @@
   * Removed ANSI example.
   * Help updated.
 
-## 2006.08.22: DKLang 3.0.1
+## 2006.08.22: DKLang 3.01
 
   * Updated for BDS 2006 compatibility, thanks to Robert Lee. 
 
