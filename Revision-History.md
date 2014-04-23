@@ -1,3 +1,8 @@
+## 2013.2.22: DKLang 5.1
+
+  * Fixed stream issue for constant editor
+  * changed $ERROR to $WARN for minimum Delphi version
+
 ## 2013.12.07: DKLang 5.0
 
   * Packages rewritten for full Delphi XE5 compatibility.
