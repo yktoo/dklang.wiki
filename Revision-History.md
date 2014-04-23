@@ -1,4 +1,4 @@
-## 2013.2.22: DKLang 5.1
+## 2014.2.22: DKLang 5.1
 
   * Fixed stream issue for constant editor
   * changed $ERROR to $WARN for minimum Delphi version
