@@ -1,3 +1,9 @@
+## 2014.5.21: DKLang 5.2
+
+  * Fixed stream reset when dynamically creating forms
+  * Updated pre-unicode alpha test for characters to TCharHelper.IsLetter
+  * Modified installation packages to work around differences in how IDE and command line read dpk files. 
+
 ## 2014.2.22: DKLang 5.1
 
   * Fixed stream issue for constant editor
