@@ -7,7 +7,7 @@ This is a most simple example on how DKLang Package works. Only GUI elements are
 
 Note that the ComboBox is loaded at the form's OnCreate event handler:
 
-
+```pascal
   procedure TfMain.FormCreate(Sender: TObject);
   var i: Integer;
   begin
@@ -18,13 +18,13 @@ Note that the ComboBox is loaded at the form's OnCreate event handler:
      // Index=0 always means the default language
    cbLanguage.ItemIndex := 0; 
   end;
-
+```
 
 
 The chosen translation is applied at the ComboBox's OnChange event handler by setting the Language Manager's Language ID:
 
 
-
+```pascal
   procedure TfMain.cbLanguageChange(Sender: TObject);
   var iIndex: Integer;
   begin
@@ -32,7 +32,7 @@ The chosen translation is applied at the ComboBox's OnChange event handler by se
     if iIndex<0 then iIndex := 0; // When there's no valid selection in cbLanguage we use the default language (Index=0)
     LangManager.LanguageID := LangManager.LanguageIDs[iIndex];
   end;
-
+```
 
 
 Notice that all controls used are Unicode-aware (provided the system font has support for the language). 
@@ -50,18 +50,18 @@ When you click the Test button, a message is displayed with the text taken from 
 
 Notice the constant resource link directive in the project source file (.dpr):
 
-    
+ ```pascal   
     {$R *.dkl_const.res}
-
+```
 
 The translation for a constant is retrieved by calling DKLangConstW():
 
-
+```pascal
     ...               
       sMsg := DKLangConstW('STestMessage');
       sCaption := DKLangConstW('SMessageCaption');
     ...
-
+```
 
 ## Frames
 File: Examples\Frames_VCL\DKLang_Frames_VCL_Demo.dpr (VCL - Win32, Win64)
@@ -108,6 +108,7 @@ The supplied LangFiles.rc file is a source resource script. Being compiled with 
 
 The latter is linked into the application using the $R directive located at Main.pas:
 
+```pascal
     ...
 
     implementation
@@ -116,11 +117,11 @@ The latter is linked into the application using the $R directive located at Main
     {$R LangFiles.res}
 
     ...
-
+```
 
 The resource-based translations are not discoverable by the Language Manager, so they need to be registered explicitly, in this case at the form's OnCreate event handler:
 
-   
+```pascal   
     procedure TfMain.FormCreate(Sender: TObject);
     var i: Integer;
     begin
@@ -128,7 +129,7 @@ The resource-based translations are not discoverable by the Language Manager, so
       LangManager.RegisterLangResource(HInstance, 'LNG_RUSSIAN', 1049);
       LangManager.RegisterLangResource(HInstance, 'LNG_GERMAN',  1031);
     ...
-    
+```    
 
 Note that you can also keep using the conventional method of scanning for .lng files in conjunction with having some language files residing in the executable's resources. 
 
@@ -152,8 +153,8 @@ This example uses file-based storage of translations stored in the preferred loc
 Scan the local documents folder to discover the included translations: 
 
 
-
+```pascal
     // Scan for language files in the local documents directory and register them in the Language Manager
     LangManager.ScanForLangFiles(TPath.GetDocumentsPath, '*.lng', False);
-
+```
 
