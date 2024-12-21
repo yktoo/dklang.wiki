@@ -11,7 +11,7 @@ This project expands DKLang Localization Package (http://yktoo.com/software/dkla
   * Complete Unicode support.
   * Storing property values for string properties. Storing property values of class `TStrings`, `TCollection` item properties and property values of `TPersistent` descendants. Only the properties recognized by the Delphi streaming mechanism as stored are processed to avoid storing excessive data.
   * A possibility for defining a set of string constants for a project. A constant is referred to by its name (binary name search is implemented). See the **Constants** example.
-  * Storing translations in plain-text files, which can be edited with any text editor. However, there's a much more convenient tool available for creating the translations, [DKLang Translation Editor](http://yktoo.com/software/dklangTraned).
+  * Storing translations in plain-text files, which can be edited with any text editor. However, there's a much more convenient tool available for creating the translations, [DKLang Translation Editor](https://yktoo.com/en/software/dklang-translation-editor).
   * Synchronous language switching in all displayed forms by changing the current language of global `TDKLanguageManager` instance.
   * Events fired in a non-visual component just before and after the language change.
   * A possibility for ignoring any properties, as well as a list of forcibly stored properties recognized as not stored. Both lists are formed using name masks (eg, `*.Font.Name`).
